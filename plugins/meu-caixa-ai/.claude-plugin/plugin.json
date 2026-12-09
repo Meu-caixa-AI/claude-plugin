@@ -1,9 +1,11 @@
 {
   "name": "meu-caixa-ai",
-  "version": "0.1.0",
+  "displayName": "meucaixa.ai",
+  "version": "0.1.1",
   "description": "Record and report your Meu Caixa transactions, and import credit card invoices, from Claude.",
   "author": {
-    "name": "Meu Caixa AI"
+    "name": "meucaixa.ai",
+    "url": "https://meucaixa.ai"
   },
   "homepage": "https://meucaixa.ai",
   "repository": "https://github.com/Meu-caixa-AI/claude-plugin",
