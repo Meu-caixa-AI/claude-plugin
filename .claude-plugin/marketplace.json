@@ -1,12 +1,14 @@
 {
   "name": "meu-caixa-ai",
-  "owner": { "name": "Meu Caixa AI" },
-  "metadata": { "description": "Official Claude plugins for Meu Caixa AI." },
+  "owner": { "name": "meucaixa.ai", "url": "https://meucaixa.ai" },
+  "metadata": { "description": "Official Claude plugins for meucaixa.ai." },
   "plugins": [
     {
       "name": "meu-caixa-ai",
+      "displayName": "meucaixa.ai",
       "source": "./plugins/meu-caixa-ai",
-      "description": "Record and report your Meu Caixa transactions, and import credit card invoices, from Claude."
+      "description": "Record and report your Meu Caixa transactions, and import credit card invoices, from Claude.",
+      "author": { "name": "meucaixa.ai", "url": "https://meucaixa.ai" }
     }
   ]
 }
